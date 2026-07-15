@@ -1,5 +1,3 @@
-console.log("JavaScript started");
-
-alert("JavaScript is executing!");
-
-console.log("JavaScript finished");
+function showMessage() {
+    alert("Congratulations! Your JavaScript is working.");
+}
